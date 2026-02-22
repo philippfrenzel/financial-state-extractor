@@ -1,0 +1,41 @@
+apiVersion: v1
+kind: Pack
+metadata:
+  name: financial-state-extractor
+  version: 1.0.0
+  display_name: Financial State Extractor — Strukturierte Datenextraktion
+  description: >-
+    Extrahiert strukturierte Finanzdaten aus abgeschlossenen Beratungsgespraechen und wandelt sie in ein kanonisches FinancialState-JSON um. Normalisiert Waehrungen, Zeitraeume und Kategorien mit Confidence-Scores.
+  repository: https://github.com/philippfrenzel/financial-state-extractor
+  license: MIT
+  author:
+    name: Philipp Frenzel
+  keywords:
+    - extraction
+    - nlp
+    - financial-data
+    - normalization
+    - confidence-scoring
+    - pipeline
+
+spec:
+  skills:
+    - name: financial-state-extractor
+      display_name: Financial State Extractor — Strukturierte Datenextraktion
+      description: >-
+        4-Schritt-Workflow: Quell-Skill-Erkennung, Datenextraktion, Normalisierung mit Confidence-Scoring, FinancialState-JSON-Zusammenbau.
+      path: ./skills/SKILL.md
+      tags:
+        - extraktion
+        - normalisierung
+        - pipeline
+
+  instructions:
+    - name: extraction-normalization-rules
+      display_name: Extraction & Normalization Rules
+      description: >-
+        Waehrungs-, Zeitraum-, Datum-, Kategorien- und Prioritaets-Normalisierungsregeln fuer die Finanzdaten-Extraktion.
+      path: ./references/extraction-normalization-rules.md
+      tags:
+        - normalisierung
+        - referenz
